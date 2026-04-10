@@ -9,7 +9,9 @@ conda create -n env_name python=py_version
 (2)  再对照算力，查找对应的cuda apk可支持的version(12.8/12.9/13.0)
 (3)  查询cuda version 在命令行 输入nvidia-smi 记住cuda version(13.2)
 (4)  确保cuda driver >= cuda apk version
-      在pytorch网址https://pytorch.org/get-started/locally/中，筛选找到对应版本的pytorch version下载命令 
+      在pytorch网址https://pytorch.org/get-started/locally/中（其他版本通过历史版本地方下载），筛选找到对应版本的pytorch version下载命令 
       pip3 install torch torchvision --index-url https://download.pytorch.org/whl/cu128
-(5）  进入创建的虚拟环境中，输入该命令 下载对应版本的pytorch 最好使用pip安装吧  方便一些
+(5）  进入创建的虚拟环境中，输入该命令 下载对应版本的pytorch 最好使用pip安装吧 
 
+3 根据requirements.txt文件，下载不同的库  
+      进入创建的虚拟环境中（kwok10）,通过pip来安装库，否则就会变得很麻烦
