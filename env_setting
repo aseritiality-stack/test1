@@ -1,0 +1,9 @@
+1 创建基础环境
+conda create -n env_name python=py_version
+按照项目要求创建环境，python版本要符合要求
+
+2 下载框架 
+以下载pytorch gpu版本的为例子
+(1)  先在维基百科查询cuda, 找到显卡(5060)对应的算力computer capability(12.0)
+
+(2)  在
