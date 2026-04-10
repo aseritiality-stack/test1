@@ -11,5 +11,5 @@ conda create -n env_name python=py_version
 (4)  确保cuda driver >= cuda apk version
       在pytorch网址https://pytorch.org/get-started/locally/中，筛选找到对应版本的pytorch version下载命令 
       pip3 install torch torchvision --index-url https://download.pytorch.org/whl/cu128
-(5）  进入创建的虚拟环境中，输入该命令 下载对应版本的pytorch
+(5）  进入创建的虚拟环境中，输入该命令 下载对应版本的pytorch 最好使用pip安装吧  方便一些
 
