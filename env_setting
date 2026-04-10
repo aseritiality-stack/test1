@@ -5,5 +5,11 @@ conda create -n env_name python=py_version
 2 下载框架 
 以下载pytorch gpu版本的为例子
 (1)  先在维基百科查询cuda, 找到显卡(5060)对应的算力computer capability(12.0)
+      链接https://en.wikipedia.org/wiki/CUDA
+(2)  再对照算力，查找对应的cuda apk可支持的version(12.8/12.9/13.0)
+(3)  查询cuda version 在命令行 输入nvidia-smi 记住cuda version(13.2)
+(4)  确保cuda driver >= cuda apk version
+      在pytorch网址https://pytorch.org/get-started/locally/中，筛选找到对应版本的pytorch version下载命令 
+      pip3 install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+(5）  进入创建的虚拟环境中，输入该命令 下载对应版本的pytorch
 
-(2)  在
